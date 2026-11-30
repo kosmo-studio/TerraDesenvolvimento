@@ -1,5 +1,81 @@
 export const todasAsNoticias = [
   {
+    id: 23,
+    slug: "gestao-rural-custos-indicadores-rentabilidade-fazenda",
+    titulo: "Gestão rural: conhecer os custos e os indicadores é essencial para a rentabilidade da fazenda",
+    subtitulo: "Em entrevista ao Programa Agronegócio, o zootecnista Bruno Longo, da Terra Desenvolvimento, destacou a importância da profissionalização da gestão, do acompanhamento dos indicadores e da análise dos custos para a tomada de decisões no campo.",
+    resumo: "Em entrevista ao Programa Agronegócio, o zootecnista Bruno Longo, da Terra Desenvolvimento, destacou a importância da profissionalização da gestão, do acompanhamento dos indicadores e da análise dos custos para a tomada de decisões no campo.",
+    imagemDestaque: "/images/noticias/bruno-longo-gestao-rural-custos-indicadores.jpg",
+    dataPublicacao: "30 de novembro de 2026",
+    autor: "Por Terra Desenvolvimento",
+    conteudo: `
+      <p>A rentabilidade de uma propriedade rural não depende apenas da produtividade ou do preço de venda. Conhecer os custos, acompanhar os indicadores e compreender os fatores que influenciam os resultados são etapas fundamentais para uma gestão mais eficiente e para a construção de negócios sustentáveis no longo prazo.</p>
+
+      <p>Esse foi um dos principais temas abordados por Bruno Longo, zootecnista da Terra Desenvolvimento, durante entrevista ao Programa Agronegócio, exibido pelo Canal TV Agro. Na conversa, ele destacou como a gestão financeira e o uso de informações estratégicas ajudam o produtor a compreender melhor sua atividade e tomar decisões mais assertivas.</p>
+
+      <h2>Gestão profissionalizada: uma necessidade para o crescimento no campo</h2>
+      <p>Ao falar sobre a trajetória da Terra Desenvolvimento, Bruno relembrou que a empresa surgiu, em 1997, justamente da necessidade de fortalecer a gestão das propriedades rurais.</p>
+
+      <p>Naquele período, o conhecimento técnico já chegava às fazendas, mas a gestão dos negócios ainda era conduzida, em muitos casos, com base na experiência e na percepção de seus responsáveis. Com as transformações econômicas e a evolução do agronegócio, tornou-se cada vez mais importante profissionalizar também a administração das atividades.</p>
+
+      <p>Ao longo de quase três décadas, a Terra tem trabalhado para contribuir com essa evolução, apoiando empresas agropecuárias na organização de seus processos e na melhoria dos resultados.</p>
+
+      <p>Bruno resumiu o propósito desse trabalho em dois objetivos: aumentar a gerenciabilidade das fazendas e ampliar sua lucratividade.</p>
+
+      <p>Para isso, a empresa busca disponibilizar informações consistentes aos gestores e tomadores de decisão, permitindo uma visão mais clara da realidade do negócio e das possibilidades de melhoria.</p>
+
+      <h2>Conhecer o custo de produção muda a perspectiva do negócio</h2>
+      <p>Um dos pontos centrais da entrevista foi a diferença entre conhecer o preço de venda e saber efetivamente quanto custa produzir.</p>
+
+      <p>Na pecuária, por exemplo, acompanhar a cotação da arroba é importante, mas essa informação, isoladamente, não revela se a atividade está gerando lucro. É necessário conhecer o custo da arroba produzida, considerando os desembolsos e os recursos envolvidos na operação.</p>
+
+      <p>Bruno destacou que mesmo em cenários de valorização do produto pode haver propriedades operando com margens negativas. Em uma das situações apresentadas durante a conversa, ele explicou que vender uma arroba por R$ 500 não representa lucro quando o custo para produzi-la chega a R$ 510.</p>
+
+      <p>Outro aspecto importante é que a valorização do preço de venda também pode elevar os custos de reposição e de outros insumos. Como exemplo, Bruno comentou sobre o impacto da valorização do boi no preço dos bezerros, mostrando que os movimentos do mercado precisam ser analisados em conjunto.</p>
+
+      <p>A mesma lógica se aplica a outras atividades: saber quanto custa produzir um litro de leite, uma tonelada de silagem ou uma arroba de carne permite avaliar a eficiência da operação e identificar oportunidades de melhoria.</p>
+
+      <p>Mais do que acompanhar quanto a propriedade vende, é fundamental compreender quanto ela gasta para produzir e qual resultado cada atividade entrega.</p>
+
+      <h2>Indicadores produtivos ajudam a enxergar oportunidades</h2>
+      <p>A entrevista também abordou a importância dos indicadores zootécnicos e produtivos para compreender o desempenho de uma fazenda.</p>
+
+      <p>Entre os exemplos apresentados por Bruno está a curva de nascimento dos bezerros. Segundo ele, esse indicador, quando analisado em conjunto com os demais dados da propriedade, permite identificar características importantes do sistema produtivo.</p>
+
+      <p>A distribuição dos nascimentos ao longo do ano pode revelar aspectos da estratégia de reprodução, do planejamento da safra, da capacidade de lotação e suporte da fazenda e até dos cuidados realizados com as pastagens.</p>
+
+      <p>O período de nascimento também influencia as etapas seguintes da produção. A época adequada pode favorecer as condições de desmama, recria e desenvolvimento dos animais, contribuindo para melhores resultados ao longo do ciclo.</p>
+
+      <p>Bruno ressaltou que não existe um único indicador mais importante que os demais. O valor está em compreender o conjunto das informações e, principalmente, as relações entre elas.</p>
+
+      <p>Quando os dados são analisados de forma integrada, o gestor consegue interpretar melhor o que acontece na propriedade e identificar quais decisões podem contribuir para o desempenho do negócio.</p>
+
+      <h2>A gestão precisa olhar para dentro e para fora da porteira</h2>
+      <p>Outro ponto destacado durante a entrevista foi a importância de acompanhar não apenas os acontecimentos dentro da fazenda, mas também os movimentos do mercado.</p>
+
+      <p>A produção agropecuária está diretamente relacionada às condições naturais. Clima, disponibilidade de água, luminosidade e condições das pastagens influenciam o desempenho das atividades. Por isso, o planejamento precisa considerar as características e os ciclos de cada região.</p>
+
+      <p>Ao mesmo tempo, fatores externos também impactam os custos e os resultados da propriedade. O preço do diesel, dos fertilizantes e dos produtos químicos, por exemplo, pode sofrer alterações em função de acontecimentos econômicos e geopolíticos.</p>
+
+      <p>Bruno citou como exemplo os efeitos recentes das movimentações relacionadas ao Estreito de Ormuz, que repercutiram nos custos de combustíveis e fertilizantes.</p>
+
+      <p>Esse cenário reforça a necessidade de acompanhar o mercado e compreender como mudanças externas podem chegar até a operação rural.</p>
+
+      <p>O trabalho de gestão, portanto, envolve duas frentes complementares: fazer bem aquilo que está sob o controle da propriedade e acompanhar os fatores externos que podem influenciar seus resultados.</p>
+
+      <h2>Informação e gestão como caminhos para melhores decisões</h2>
+      <p>A conversa reforçou uma mensagem importante para o agronegócio: a eficiência produtiva precisa caminhar junto com a eficiência da gestão.</p>
+
+      <p>Conhecer os custos, acompanhar os indicadores, interpretar os resultados e observar as movimentações do mercado são práticas que ampliam a capacidade de planejamento e tornam as decisões mais fundamentadas.</p>
+
+      <p>Com quase 30 anos de atuação, a Terra Desenvolvimento segue contribuindo para a profissionalização da gestão agropecuária, levando informações e ferramentas de análise para apoiar produtores e gestores na busca por propriedades mais organizadas e rentáveis.</p>
+
+      <p>A gestão começa com o conhecimento da realidade do negócio. É a partir dele que as oportunidades podem ser identificadas e as decisões transformadas em resultados.</p>
+
+      <p>Conheça o trabalho da Terra Desenvolvimento em <a href="https://terradesenvolvimento.com.br" target="_blank" rel="noopener noreferrer">www.terradesenvolvimento.com.br</a>.</p>
+    `,
+  },
+  {
     id: 22,
     slug: "reforma-tributaria-agronegocio-produtor-rural-2027",
     titulo: "Reforma tributária no agronegócio: o que o produtor rural precisa organizar para se preparar para 2027?",
