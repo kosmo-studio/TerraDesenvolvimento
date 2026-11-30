@@ -1,5 +1,210 @@
 export const todasAsNoticias = [
   {
+    id: 22,
+    slug: "reforma-tributaria-agronegocio-produtor-rural-2027",
+    titulo: "Reforma tributária no agronegócio: o que o produtor rural precisa organizar para se preparar para 2027?",
+    subtitulo: "Com mudanças graduais até 2033, a nova estrutura tributária exige atenção ao enquadramento do produtor, às operações de compra e venda, aos documentos fiscais e ao planejamento financeiro das propriedades rurais.",
+    resumo: "Com mudanças graduais até 2033, a nova estrutura tributária exige atenção ao enquadramento do produtor, às operações de compra e venda, aos documentos fiscais e ao planejamento financeiro das propriedades rurais.",
+    imagemDestaque: "/images/noticias/camila-sa-reforma-tributaria-agronegocio-2027.jpg",
+    dataPublicacao: "30 de novembro de 2026",
+    autor: "Por Professora Camila Sá",
+    conteudo: `
+      <p>A reforma tributária está mudando a forma como os tributos são calculados no Brasil, e o agronegócio também será diretamente impactado por essa transformação. Para produtores rurais, sejam pessoas físicas ou jurídicas, compreender as novas regras é fundamental para avaliar custos, organizar processos e tomar decisões mais alinhadas à realidade de cada propriedade.</p>
+
+      <p>Embora a transição tenha começado em 2026, uma parte importante das mudanças passa a valer a partir de 2027. O novo modelo substituirá tributos conhecidos, como PIS, Cofins, ICMS e ISS, pela Contribuição sobre Bens e Serviços (CBS) e pelo Imposto sobre Bens e Serviços (IBS).</p>
+
+      <p>Mas o que isso significa na prática para quem produz? Como ficam os produtores pessoa física? O limite de R$ 3,6 milhões interfere no enquadramento? E como compras, vendas e créditos tributários podem influenciar os resultados da fazenda?</p>
+
+      <p>A advogada tributarista e professora Camila Sá explica os principais pontos da reforma e apresenta caminhos para que o produtor rural comece a organizar sua atividade diante da nova realidade.</p>
+
+      <h2>Uma nova estrutura de tributação começa a ser implementada</h2>
+      <p>A reforma tributária promove uma mudança significativa na maneira como os tributos sobre o consumo são calculados no Brasil.</p>
+
+      <p>O modelo prevê a substituição do ISS, ICMS, PIS, Cofins e de grande parte do IPI por dois novos tributos: o IBS, de competência estadual e municipal, e a CBS, de competência federal.</p>
+
+      <p>Os dois seguem a lógica do Imposto sobre Valor Adicionado (IVA), adotada em diversos países, e têm como característica central a não cumulatividade.</p>
+
+      <p>Na prática, isso significa que o contribuinte recolhe o imposto sobre suas vendas, mas pode descontar créditos relativos aos tributos incidentes sobre determinadas compras e serviços utilizados no negócio, respeitadas as condições legais.</p>
+
+      <p>Para exemplificar: uma empresa que compra uma mercadoria por R$ 10 e depois a vende por R$ 18 destaca o imposto sobre o valor da venda, mas pode aproveitar o crédito relativo à tributação da compra. A incidência efetiva considera, portanto, o valor agregado naquela etapa da operação.</p>
+
+      <p>Esse mecanismo é especialmente relevante para o agronegócio, que possui uma cadeia produtiva extensa, envolvendo aquisição de insumos, contratação de serviços, produção, armazenamento, comercialização e, em muitos casos, exportação.</p>
+
+      <h2>A transição vai até 2033: o que acontece em cada etapa?</h2>
+      <p>A implementação da reforma será gradual, permitindo que empresas e produtores se adaptem ao novo sistema enquanto os tributos atuais são substituídos.</p>
+
+      <p>Em 2026, o sistema entrou em fase de testes. As notas fiscais passaram a apresentar os novos tributos, mas o cumprimento das obrigações previstas para essa etapa não implicou recolhimento dos novos valores.</p>
+
+      <p>A partir de 2027, começa uma mudança mais significativa: PIS e Cofins deixam de existir e dão lugar à CBS. O IPI terá alíquota reduzida a zero para a maior parte dos produtos.</p>
+
+      <p>O IBS também começa a ser aplicado, inicialmente com uma alíquota simbólica em 2027 e 2028. Entre 2029 e 2032, ICMS e ISS serão reduzidos gradualmente, enquanto o IBS ocupará o espaço desses tributos.</p>
+
+      <p>A transição será concluída em 2033.</p>
+
+      <p>Esse período exige atenção porque, durante alguns anos, diferentes regras e obrigações precisarão ser acompanhadas simultaneamente. Ao mesmo tempo, oferece uma oportunidade para que o produtor reorganize seus controles, revise seus procedimentos e avalie os impactos da nova sistemática.</p>
+
+      <h2>Produtor pessoa física ou jurídica: quem será contribuinte?</h2>
+      <p>Uma das particularidades da reforma para o agronegócio é o tratamento específico dado aos produtores rurais, considerando que a atividade pode ser desenvolvida tanto por pessoas físicas quanto por empresas.</p>
+
+      <p>A regra geral estabelece que produtores rurais com faturamento anual inferior a R$ 3,6 milhões não são obrigados a recolher IBS e CBS, independentemente de atuarem como pessoa física ou jurídica. Esses produtores podem optar pelo regime regular, mas não precisam ingressar obrigatoriamente.</p>
+
+      <p>Já aqueles com faturamento igual ou superior a R$ 3,6 milhões passam a ser contribuintes do IBS e da CBS.</p>
+
+      <p>É importante destacar que essa mudança não altera automaticamente a tributação do Imposto de Renda. A apuração do IR da pessoa física e os regimes de tributação das empresas, como lucro real, lucro presumido e Simples Nacional, continuam sendo tratados separadamente.</p>
+
+      <p>Para empresas do Simples Nacional, existe a possibilidade de permanecer com o recolhimento dos tributos dentro da guia única ou optar pelo recolhimento de IBS e CBS por fora. Essa decisão precisa ser avaliada com a contabilidade.</p>
+
+      <p>No caso do produtor pessoa física que ultrapassar o limite e se tornar contribuinte, será necessário realizar um cadastro no CNPJ a partir de 1º de janeiro de 2027 para fins de apuração e recolhimento dos novos tributos. Isso não significa abrir uma empresa ou deixar de atuar como pessoa física: trata-se de um cadastro específico para atender às novas obrigações.</p>
+
+      <p>Para os produtores que permanecerem abaixo do limite e não optarem pelo regime regular, foi aprovada uma dispensa do CNPJ até o final de 2028, mantendo-se a utilização do CPF nesse período.</p>
+
+      <h2>O que entra no cálculo dos R$ 3,6 milhões?</h2>
+      <p>Outro cuidado importante é compreender que o limite não considera simplesmente todo o dinheiro que entra no caixa do produtor.</p>
+
+      <p>A apuração considera o faturamento decorrente da atividade rural, como a venda de gado, soja, leite e outros produtos produzidos na propriedade.</p>
+
+      <p>Determinadas operações ficam fora dessa conta, como a venda de um imóvel rural, da própria fazenda ou de máquinas e equipamentos usados na produção. Os valores recebidos em contratos de integração também não entram no cálculo. No caso de adiantamentos por vendas com entrega futura, a receita é considerada no mês da entrega do produto.</p>
+
+      <p>Além disso, quando o produtor possui participação em outra empresa que também desenvolve atividade agropecuária, as receitas dessas atividades precisam ser consideradas conjuntamente para fins de enquadramento, conforme as regras aplicáveis.</p>
+
+      <p>O limite de R$ 3,6 milhões será atualizado anualmente pela inflação a partir de 2027.</p>
+
+      <p>Para o primeiro enquadramento, em 2026, foi considerado o faturamento de 2024. Nas apurações seguintes, a referência passa a ser o faturamento do próprio ano.</p>
+
+      <p>Também é importante acompanhar o crescimento da receita durante o exercício: quando o limite é ultrapassado em até 20%, o produtor permanece na condição anterior até o encerramento do ano e passa a ser contribuinte no ano seguinte. Quando a ultrapassagem supera 20%, o ingresso ocorre a partir do segundo mês seguinte ao excesso.</p>
+
+      <p>Por isso, propriedades próximas desse limite precisam acompanhar o faturamento mensalmente.</p>
+
+      <h2>Vale a pena permanecer fora do regime regular?</h2>
+      <p>Mesmo quando não é obrigado a recolher IBS e CBS, o produtor rural pode optar por ingressar no regime regular.</p>
+
+      <p>Essa decisão merece uma análise cuidadosa porque envolve não apenas os tributos devidos pelo próprio produtor, mas também a relação comercial com quem compra sua produção.</p>
+
+      <p>Um dos pontos centrais é o chamado crédito presumido.</p>
+
+      <p>Quando um produtor que não é contribuinte vende sua produção para uma empresa contribuinte do IBS e da CBS, o comprador pode aproveitar um crédito presumido calculado sobre o valor da aquisição, conforme percentual definido pelo governo.</p>
+
+      <p>Esse mecanismo foi criado para preservar a lógica de não cumulatividade da reforma, considerando que muitos produtores rurais permanecerão fora do regime regular.</p>
+
+      <p>O percentual do crédito presumido, entretanto, precisa ser divulgado. Por isso, seu impacto nas negociações deve ser acompanhado.</p>
+
+      <p>Na prática, o enquadramento pode influenciar a competitividade comercial. Um comprador pode considerar o crédito tributário associado à aquisição ao negociar com diferentes fornecedores. Ao mesmo tempo, o produtor que está no regime regular precisa recolher os tributos destacados em suas operações.</p>
+
+      <p>A conta, portanto, deve considerar os dois lados da negociação.</p>
+
+      <p>Existem também situações em que permanecer fora do regime pode representar uma vantagem comercial. Frutas, verduras, legumes e ovos, por exemplo, possuem alíquota zero nas condições previstas na legislação. Nessas operações, a aquisição de produtores não contribuintes pode permitir crédito presumido ao comprador, enquanto a compra de produtores contribuintes não gera esse crédito.</p>
+
+      <p>Outro ponto é o tratamento das aquisições de tratores, máquinas e implementos agrícolas para produtores que permanecem fora do sistema, conforme a regra específica apresentada na análise tributária.</p>
+
+      <p>A orientação é avaliar o perfil das vendas, dos compradores, das compras e dos custos antes de tomar a decisão. A opção pelo regime regular exige atenção: uma vez realizada, permanece válida pelo menos até o final daquele ano, e a saída passa a produzir efeitos a partir de 1º de janeiro do ano seguinte.</p>
+
+      <h2>Compras, documentos fiscais e créditos: a organização ganha importância</h2>
+      <p>Para os produtores que serão contribuintes do IBS e da CBS, a qualidade da documentação fiscal passa a ter uma influência ainda maior sobre a apuração dos tributos.</p>
+
+      <p>Compras de insumos, materiais, equipamentos e contratação de serviços podem gerar créditos tributários, desde que atendam às exigências legais.</p>
+
+      <p>Na rotina da propriedade, isso pode envolver desde a aquisição de fertilizantes, rações, medicamentos veterinários e máquinas até serviços contratados de veterinários, motoristas e outros profissionais.</p>
+
+      <p>Mas não basta realizar a compra. Para aproveitar o crédito, é necessário ter documentação fiscal adequada.</p>
+
+      <p>A nota, o cupom ou outro documento precisa identificar corretamente o comprador, com seu CPF ou CNPJ, apresentar a descrição daquilo que foi adquirido e ser encaminhado à contabilidade no período adequado.</p>
+
+      <p>Essa organização precisa acontecer ao longo do mês, porque a apuração do IBS e da CBS será mensal, diferentemente da declaração do Imposto de Renda da pessoa física, que possui periodicidade anual.</p>
+
+      <p>Outro requisito importante é a comprovação de que o tributo incidente na aquisição foi efetivamente pago, conforme as regras do sistema. A emissão da nota fiscal, isoladamente, não garante o aproveitamento do crédito.</p>
+
+      <p>O chamado split payment, mecanismo pelo qual o sistema de pagamento separa automaticamente a parcela do imposto destinada ao governo e o valor devido ao fornecedor, ainda estava em desenvolvimento na análise apresentada. A legislação, entretanto, já estabelece a necessidade de recolhimento efetivo para que o crédito seja aproveitado.</p>
+
+      <p>Para quem não é contribuinte do IBS e da CBS, essa sistemática de aproveitamento de créditos não se aplica da mesma forma.</p>
+
+      <p>Diante dessas exigências, a organização das compras e a relação com fornecedores que emitem documentação fiscal adequada passam a integrar diretamente o planejamento tributário da fazenda.</p>
+
+      <h2>Agricultura e pecuária possuem tratamentos específicos</h2>
+      <p>A reforma prevê regras diferenciadas para determinadas operações do agronegócio. Por isso, é importante compreender o tratamento de cada produto e atividade desenvolvida na propriedade.</p>
+
+      <h3>Grãos e insumos agropecuários</h3>
+      <p>Na venda de grãos in natura, há previsão de redução de 60% nas alíquotas de IBS e CBS, resultando no recolhimento de 40% da alíquota cheia.</p>
+
+      <p>Para esse enquadramento, a legislação considera in natura os produtos que passaram apenas por processos como secagem, limpeza, debulha, resfriamento ou acondicionamento para transporte e armazenamento. Processos de industrialização ou apresentação em embalagens específicas podem alterar essa classificação.</p>
+
+      <p>Quando os grãos são comercializados como insumos para a fabricação de ração ou para alimentação animal, também existe redução de 60%, acompanhada da possibilidade de diferimento do recolhimento para uma etapa posterior da cadeia.</p>
+
+      <p>O diferimento, nesse caso, representa o adiamento do recolhimento do tributo para o próximo elo da operação. Essa possibilidade depende de o vendedor ser contribuinte do IBS e da CBS.</p>
+
+      <h3>Comercialização do gado</h3>
+      <p>Na venda de bovinos vivos, também está prevista a redução de 60% nas alíquotas dos novos tributos.</p>
+
+      <p>Já a comercialização da carne pelo frigorífico possui alíquota zero, considerando o tratamento da carne na cesta básica.</p>
+
+      <p>Essa diferença pode gerar acúmulo de créditos na operação do frigorífico e se tornar um dos elementos considerados nas negociações de preço do boi.</p>
+
+      <p>Por isso, além de conhecer o tratamento tributário de cada etapa, é importante acompanhar como essas regras podem repercutir nas relações comerciais entre produtores e compradores.</p>
+
+      <h3>Exportações</h3>
+      <p>As exportações possuem tratamento específico, com imunidade ao IBS e à CBS.</p>
+
+      <p>A venda para uma indústria exportadora ou para uma trading também pode ocorrer com suspensão dos tributos, desde que as empresas compradoras atendam aos requisitos legais.</p>
+
+      <p>Para o produtor que comercializa sua produção por esses canais, vale verificar se o comprador está devidamente habilitado para usufruir desse tratamento.</p>
+
+      <h2>Pessoa física, empresa rural ou holding: qual estrutura faz mais sentido?</h2>
+      <p>Outra questão importante é avaliar se a atividade rural deve continuar sendo desenvolvida pela pessoa física ou passar a operar por meio de uma pessoa jurídica, incluindo estruturas patrimoniais como holdings.</p>
+
+      <p>A reforma torna essa análise ainda mais relevante, mas não existe uma resposta única. Cada propriedade possui características próprias, diferentes fontes de renda, patrimônio, objetivos familiares e perspectivas de crescimento.</p>
+
+      <p>Para o produtor pessoa física que ultrapassar o limite de R$ 3,6 milhões e passar a recolher IBS e CBS, pode ser interessante comparar a carga tributária de continuar na pessoa física com a possibilidade de estruturar a atividade por meio de um CNPJ.</p>
+
+      <p>Essa avaliação precisa considerar também o Imposto de Renda.</p>
+
+      <p>A partir de 2026, pagamentos de lucros e dividendos superiores a R$ 50 mil por mês, de uma mesma empresa para uma mesma pessoa física, passaram a estar sujeitos à retenção de 10% de Imposto de Renda sobre o total. Também foi instituído um imposto mínimo para pessoas com rendimentos anuais superiores a R$ 600 mil.</p>
+
+      <p>Assim, ao comparar pessoa física e jurídica, é necessário considerar a tributação da empresa, a distribuição de lucros e os demais rendimentos recebidos pelos sócios.</p>
+
+      <h2>Quando uma holding pode fazer sentido?</h2>
+      <p>Uma holding pode ser uma alternativa para produtores que desejam centralizar a administração do patrimônio, organizar a sucessão familiar e estruturar a participação dos herdeiros no negócio.</p>
+
+      <p>Entre suas possibilidades estão a doação de cotas com reserva de usufruto e a utilização de cláusulas de proteção patrimonial, como inalienabilidade e impenhorabilidade, conforme o planejamento jurídico realizado.</p>
+
+      <p>Entretanto, essa estrutura também possui custos e consequências tributárias que precisam ser avaliados.</p>
+
+      <p>Uma das mudanças que merece atenção é o tratamento do ITCMD, imposto incidente sobre doações e heranças. As alterações mencionadas na análise de 2026 preveem avaliação das cotas de holdings pelo valor de mercado dos bens e alíquotas progressivas, observada a necessidade de adaptação da legislação de cada estado.</p>
+
+      <p>Outro ponto envolve o arrendamento rural. Quando a holding é proprietária da terra e realiza o arrendamento para o produtor da família, a operação passa a estar sujeita ao IBS e à CBS, com redução de 70% da alíquota. O tributo poderá gerar crédito para o arrendatário que seja contribuinte, enquanto, para aquele que não é contribuinte, poderá representar um custo.</p>
+
+      <p>Por isso, a decisão de constituir uma holding deve considerar não apenas a tributação atual, mas também os objetivos de longo prazo para o patrimônio. Uma propriedade destinada à venda pode exigir uma estratégia diferente daquela que se pretende manter e transmitir às próximas gerações.</p>
+
+      <h2>Por onde começar? Quatro medidas para preparar a fazenda</h2>
+      <p>Diante de tantas mudanças, o primeiro passo não é necessariamente alterar a estrutura da propriedade ou abrir uma empresa. É conhecer a situação atual e organizar as informações que permitirão avaliar os impactos da reforma.</p>
+
+      <p>Algumas medidas merecem prioridade:</p>
+
+      <h3>1. Organizar os cadastros e a emissão de documentos fiscais</h3>
+      <p>A contabilidade precisa estar preparada para atender às novas exigências de cadastro e emissão de notas, garantindo que as operações estejam corretamente registradas.</p>
+
+      <h3>2. Acompanhar o faturamento e verificar o enquadramento</h3>
+      <p>É importante identificar a posição da propriedade em relação ao limite de R$ 3,6 milhões e acompanhar a evolução das receitas ao longo do ano.</p>
+
+      <h3>3. Melhorar os controles das compras e dos pagamentos</h3>
+      <p>Notas fiscais, comprovantes, contratos de prestação de serviços e registros das aquisições precisam estar organizados e disponíveis para a contabilidade, permitindo avaliar e aproveitar os créditos aplicáveis.</p>
+
+      <h3>4. Simular a carga tributária e avaliar os possíveis impactos financeiros</h3>
+      <p>Com os registros de compras e vendas, é possível estimar a carga tributária futura e verificar se haverá necessidade de rever preços, custos, fornecedores, estrutura jurídica ou estratégias comerciais.</p>
+
+      <p>Esse trabalho deve ser realizado com o apoio de profissionais especializados. O contador ocupa uma posição central na organização dos documentos, nos cadastros, no enquadramento das atividades e na apuração dos tributos. Já o planejamento tributário, as simulações e as decisões que envolvem a estrutura do negócio podem exigir também o acompanhamento de um profissional especializado em Direito Tributário.</p>
+
+      <h2>Informação e planejamento como aliados da gestão rural</h2>
+      <p>A reforma tributária representa uma mudança relevante para o ambiente de negócios brasileiro e exige atenção de todos os setores do agronegócio.</p>
+
+      <p>Para o produtor rural, compreender o próprio enquadramento, organizar a documentação, avaliar as operações e simular os impactos financeiros são medidas importantes para conduzir essa transição com mais clareza.</p>
+
+      <p>A legislação ainda passa por regulamentações e atualizações, o que torna necessário acompanhar as novas orientações e revisar os estudos sempre que houver mudanças.</p>
+
+      <p>Mais do que esperar todas as regras estarem definitivamente consolidadas, o produtor pode começar a trabalhar com as informações disponíveis e preparar sua propriedade para as próximas etapas.</p>
+
+      <p>A organização de hoje contribui para decisões mais seguras amanhã. E, em um cenário de mudanças, conhecimento e planejamento continuam sendo ferramentas essenciais para a gestão do negócio rural.</p>
+    `,
+  },
+  {
     id: 21,
     slug: "manejo-de-pastagens-e-eficiencia-na-pecuaria-como-garantir-lucro-no-campo",
     titulo: "Manejo de Pastagens e Eficiência na Pecuária: Como Garantir Lucro no Campo",
