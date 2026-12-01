@@ -1194,7 +1194,7 @@ export const todasAsNoticias = [
         `
     },
    {
-  "id": 8,
+  "id": 24,
   "slug": "Parceiros-da-Terra",
   "titulo": "Parceiros da Terra: um encontro para falar sobre o que realmente gera resultado no campo.",
   "resumo": "No dia 17 de outubro, em Tocantins, realizamos o evento “Parceiros da Terra”, que reuniu empresas fundamentais para o agronegócio da nossa região...",
