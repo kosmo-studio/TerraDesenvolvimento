@@ -12,7 +12,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 import { ExternalLink } from "lucide-react";
 import type { ExternalNewsMetadata, ExternalNewsMetadataResponse } from "@shared/api";
 
-type NewsItem =
+export type NewsItem =
   | {
       type: "internal";
       id: number;
@@ -33,26 +33,35 @@ type NewsItem =
       source: string;
     };
 
-const formatExternalDate = (publishedAt?: string) => {
+export const formatExternalDate = (publishedAt?: string) => {
   if (!publishedAt) return "";
+
+  const date = new Date(publishedAt);
+  if (Number.isNaN(date.getTime())) return "";
 
   return new Intl.DateTimeFormat("pt-BR", {
     day: "2-digit",
     month: "long",
     year: "numeric",
-  }).format(new Date(publishedAt));
+  }).format(date);
 };
 
-const getExternalTimestamp = (publishedAt?: string) => {
+export const getExternalTimestamp = (publishedAt?: string) => {
   if (!publishedAt) return 0;
 
   const timestamp = Date.parse(publishedAt);
   return Number.isNaN(timestamp) ? 0 : timestamp;
 };
 
-const getSourceFromUrl = (url: string) => new URL(url).hostname.replace(/^www\./, "");
+export const getSourceFromUrl = (url: string) => {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return "Fonte externa";
+  }
+};
 
-const buildInternalItems = (): NewsItem[] =>
+export const buildInternalItems = (): NewsItem[] =>
   noticiasInternasOrdenadas.map((noticia) => ({
     type: "internal",
     id: noticia.id,
@@ -63,7 +72,7 @@ const buildInternalItems = (): NewsItem[] =>
     link: `/noticias/${noticia.slug}`,
   }));
 
-const buildExternalItems = (externalArticles: ExternalNewsMetadata[]): NewsItem[] =>
+export const buildExternalItems = (externalArticles: ExternalNewsMetadata[]): NewsItem[] =>
   noticiasExternas.map((noticia) => {
     const metadata = externalArticles.find((article) => article.url === noticia.url);
     const publishedAt = metadata?.publishedAt;
@@ -152,7 +161,7 @@ const ArticleSection = () => {
         });
         if (!response.ok) throw new Error("Falha ao carregar noticias externas");
         const data: ExternalNewsMetadataResponse = await response.json();
-        setExternalArticles(data.articles);
+        setExternalArticles(Array.isArray(data?.articles) ? data.articles : []);
       } catch (error) {
         if (!controller.signal.aborted) {
           setExternalArticles([]);
@@ -174,7 +183,7 @@ const ArticleSection = () => {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {newsItems.map((item, index) => (
-            <AnimatedSection key={`${item.type}-${item.id}`} delay={index * 100}>
+            <AnimatedSection key={`${item.type}-${item.id}`} delay={(index % 3) * 100}>
               <ArticleCard item={item} />
             </AnimatedSection>
           ))}
@@ -192,18 +201,16 @@ export default function Noticias() {
         <AnimatedSection variant="fade">
           <HeroSection backgroundImage="/images/bg-noticias.webp" title="" subtitle="" />
         </AnimatedSection>
-        <AnimatedSection>
-          <section className="z-20">
-            <div className="container mx-auto pt-14 max-w-7xl shadow-[0px_-30px_15px_-10px_rgba(0,0,0,0.3)] text-center bg-white relative -mt-24 md:-mt-36">
-              <div className="py-10">
-                <h1 className="text-3xl md:text-4xl lg:text-5xl md:text-center font-bold font-lexend text-terra-navy">
-                  Notícias
-                </h1>
-              </div>
-              <ArticleSection />
+        <section className="z-20">
+          <div className="container mx-auto pt-14 max-w-7xl shadow-[0px_-30px_15px_-10px_rgba(0,0,0,0.3)] text-center bg-white relative -mt-24 md:-mt-36">
+            <div className="py-10">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl md:text-center font-bold font-lexend text-terra-navy">
+                Notícias
+              </h1>
             </div>
-          </section>
-        </AnimatedSection>
+            <ArticleSection />
+          </div>
+        </section>
       </main>
       <Footer />
     </div>

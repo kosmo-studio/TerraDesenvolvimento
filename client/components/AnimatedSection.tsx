@@ -6,12 +6,19 @@ interface AnimatedSectionProps {
   children: React.ReactNode;
   delay?: number; 
   variant?: 'fade' | 'slideUp'; 
+  threshold?: number;
 }
 
-export default function AnimatedSection({ children, delay = 0, variant = 'slideUp' }: AnimatedSectionProps) {
+export default function AnimatedSection({
+  children,
+  delay = 0,
+  variant = 'slideUp',
+  threshold = 0,
+}: AnimatedSectionProps) {
   const { ref, inView } = useInView({
     triggerOnce: true,
-    threshold: 0.1,   
+    threshold,
+    fallbackInView: true,
   });
 
   const transitionDelay = delay ? { transitionDelay: `${delay}ms` } : {};
